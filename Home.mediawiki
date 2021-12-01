@@ -7,3 +7,5 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 Here is an image:
 
 [[https://github.com/XynaPublisherTest/repository/Manager/master/Modelling-Hints]]
+
+https://github.com/XynaPublisherTest/Manager/wiki/Modelling-Hints
