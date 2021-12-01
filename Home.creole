@@ -5,7 +5,11 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ==An Image says more than a Thousand Words==
 Here is an image:
+
 [[/images/stars.jpg|Stars on a night sky]]
+
 {{/images/stars.jpg|Stars}}
+
+{{https://github.com/XynaPublisherTest/Anyx-Documentation/master/images/stars.jpg|Another Stars}}
 
 [[Night Sky]]
