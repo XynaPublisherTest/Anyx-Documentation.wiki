@@ -10,6 +10,6 @@ Here is an image:
 
 {{/images/stars.jpg|Stars}}
 
-{{https://github.com/XynaPublisherTest/Anyx-Documentation/master/images/stars.jpg|Another Stars}}
+{{https://github.com/XynaPublisherTest/repository/Anyx-Documentation/master/images/stars.jpg|Another Stars}}
 
 [[Night Sky]]
