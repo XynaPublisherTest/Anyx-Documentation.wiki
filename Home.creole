@@ -3,13 +3,7 @@
 ==What is Anyx==
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
 
-==An Image says more than a Thousand Words==
+==Manager==
 Here is an image:
 
-[[/images/stars.jpg|Stars on a night sky]]
-
-{{/images/stars.jpg|Stars}}
-
-{{https://github.com/XynaPublisherTest/repository/Anyx-Documentation/master/images/stars.jpg|Another Stars}}
-
-[[Night Sky]]
+[[https://github.com/XynaPublisherTest/repository/Manager/master/Modelling-Hints]]
